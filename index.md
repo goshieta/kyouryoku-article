@@ -1,6 +1,7 @@
 ---
 title: 峡緑（KyouRyoku）へようこそ
 description: このページはに峡緑が運営する各種サービスのヘルプや、使い方等がまとめられています。
+order: 0
 ---
 # 峡緑（KyouRyoku）へようこそ
 
