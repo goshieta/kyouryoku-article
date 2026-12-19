@@ -18,6 +18,7 @@ order: 0
 現在峡緑が運営しているサービスは以下の通りとなっています。リンクはそのサービスのトップページに飛びます。
 
 - [峡緑](https://kyouryoku.net)
+- [Mui-starina](https://kyouryoku.net/muistarina)
 - [ソクモン](https://sokumon.kyouryoku.net)
 - [2(MhYg)](https://2mhyg.kyouryoku.net)
 
@@ -25,6 +26,7 @@ order: 0
 
 峡緑が提供している各種サービスの詳細情報、ヘルプ等は以下のリンクから確認してください。
 
+- [Mui-starina](/Mui-starina/index.md)
 - [ソクモン](/ソクモン/index.md)
 - [2(MhYg)](/2MhYg/index.md)
 - [峡緑アカウント](/アカウント/index.md)
@@ -33,6 +35,8 @@ order: 0
 
 - [プライバシーポリシー](/プライバシーポリシー.md)
 - [利用規約](/利用規約.md)
+- [特定商取引法に基づく表記](/特定商取引法に基づく表記.md)
+- [運営情報](/運営情報.md)
 
 また、峡緑の運営しているサービスに関して、ご意見などある方は以下のページからフォームにアクセスしてください。
 
