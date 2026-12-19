@@ -26,7 +26,7 @@ order: 0
 
 峡緑が提供している各種サービスの詳細情報、ヘルプ等は以下のリンクから確認してください。
 
-- [Mui-starina](/mui-starina/index.md)
+- [Mui-starina](/Mui-starina/index.md)
 - [ソクモン](/ソクモン/index.md)
 - [2(MhYg)](/2MhYg/index.md)
 - [峡緑アカウント](/アカウント/index.md)
